@@ -1,0 +1,86 @@
+MARSAL SOREN
+Java Full Stack Engineer | Cloud & Backend
+Bengaluru, Karnataka (Open to Relocate)
++91 98013 02230 | marsal@200630.xyz
+GitHub: https://github.com/DedSec2050
+LinkedIn: https://www.linkedin.com/in/marsal-soren-535453277/
+LeetCode: https://leetcode.com/u/DedSec_py/ | Codeforces: https://codeforces.com/profile/dedsec.py
+
+PROFILE
+Java full-stack engineer focused on Spring Boot services, secure APIs, distributed
+systems, and cloud infrastructure automation. Builds end-to-end products across
+backend, frontend, messaging, observability, and deployment.
+
+TECHNICAL SKILLS
+Languages: Java, Python, Go, JavaScript
+Backend: Spring Boot, Spring Security, Hibernate, Node.js, RESTful APIs, Web Services
+Frontend: React
+Databases: PostgreSQL, MySQL, MongoDB, Firebase, Redis
+Cloud & Infrastructure: Docker, Podman, Terraform, Cloudflare, AWS, Azure, Ansible, Linux, Caddy
+Messaging: RabbitMQ
+Monitoring & Analytics: Firebase Performance Monitoring, Google Analytics / Firebase Analytics, Cloud Logging
+Core Strengths: Data Structures & Algorithms, OOP, Operating Systems, Computer Networks, DBMS
+
+EXPERIENCE
+MathCo | Intern | Bengaluru, Karnataka, India (On-site) | January 2026 – May 2026
+- Analyzed healthcare provider-period marketing effectiveness, measuring incremental
+  TRx, NBRx, growth, lift, and ROI to assess campaign performance and commercial impact.
+- Designed and implemented statistical models to estimate incremental impact from provider
+  registrations and omnichannel engagement, isolating campaign effects from baseline trends.
+- Calculated and monitored incremental lift, ROI, conversion rate, cost efficiency, engagement rate, and
+  prescription growth to inform marketing investment and campaign optimization.
+
+AnantKaal | SDE Intern (Remote) | June 2024 – January 2025
+- Built e-learning backend APIs for 500+ users across authentication, progress
+  tracking, assessments, gamification, and analytics, driving a 35% increase in
+  learner engagement (Firebase Analytics).
+- Integrated Razorpay with Firebase Cloud Functions for payment initiation,
+  verification, webhooks, status synchronization, and retries, reducing payment
+  failures by 20% and manual billing by 40% (Firebase Cloud Logging).
+- Profiled and optimized request-processing workflows with Postman and Newman,
+  reducing average API response latency by 25%.
+
+SELECTED PROJECTS
+NotifyX — Distributed Notification & Communication Platform
+Java 25, Spring Boot, React / TypeScript, Spring Security, RabbitMQ, PostgreSQL, Redis
+- Architected a multi-tenant modular monolith with a React / TypeScript dashboard.
+- Implemented JWT authentication, RBAC, hashed project-scoped API keys, and tenant isolation.
+- Built priority-queue delivery and reliable event publishing with the transactional
+  outbox pattern and PostgreSQL SKIP LOCKED.
+- Integrated Brevo delivery workflows, status webhooks, retry backoff, and Razorpay
+  subscription entitlements.
+Source: https://github.com/BeanStackz/notifyX
+API docs: https://beanstackz.github.io/notifyX/API-reference.html
+
+ProActinet — Network Monitoring Platform
+Python, Django, Go, Next.js, TypeScript, WebSockets, PostgreSQL
+- Connected a Go daemon monitoring Suricata events to a Django backend over WebSockets.
+- Built a Next.js visualization panel; the live frontend requires the backend deployment.
+- The organization repositories include the central backend, frontend panel, daemon,
+  and Go installer.
+Source: https://github.com/ProActinet
+Live frontend: https://proactinet.200630.xyz/
+Video demo: https://www.youtube.com/watch?v=GC65GEMmGZc
+
+Deploy-IT — Automated Azure Resource Provisioner
+Terraform, Azure, Cloudflare, Linux, Cloudflare R2
+- Provisions Azure resource groups, virtual networks, subnets, public IPs, and Linux VMs.
+- Configures SSH-key access, Cloudflare DNS / proxying, and remote Terraform state on R2.
+Source: https://github.com/D-VSec/Deploy-IT
+
+Rate Limiter — Java Library and Spring Boot Demo
+Java 25, Spring Boot, Maven, JUnit 5, k6
+- Built a thread-safe fixed-window limiter with independent per-channel quotas.
+- Added an HTTP demo, concurrency and boundary tests, and a k6 results dashboard.
+- Limiter state is local to one JVM; it does not enforce a shared multi-instance quota.
+Source: https://github.com/DedSec2050/rate-limiter
+Dashboard: https://dedsec2050.github.io/rate-limiter/
+
+EDUCATION
+Sir M. Visvesvaraya Institute of Technology, Bengaluru | November 2022 – July 2026
+B.Tech. in Electronics and Communication Engineering | CGPA: 8.29
+
+ACHIEVEMENTS
+- Solved 500+ LeetCode problems; peak rating 1723.
+- Achieved Specialist rank on Codeforces.
+- Runner-up, Quantamaze 2.0 Hackathon.
